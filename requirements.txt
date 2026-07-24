@@ -1,0 +1,9 @@
+numpy
+pandas
+langchain
+chromadb
+sentence-transformers
+llama-cpp-python
+pypdf
+python-dotenv
+jupyter
